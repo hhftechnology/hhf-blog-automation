@@ -468,5 +468,27 @@
       "vulnerability-exploit"
     ],
     "title": "Daily Threat Briefing: Saturday, November 28, 2026"
+  },
+  {
+    "cves": [
+      "CVE-2026-138223",
+      "CVE-2026-138082",
+      "CVE-2026-138090"
+    ],
+    "date": "2026-11-29",
+    "industries": [
+      "technology",
+      "education",
+      "finance"
+    ],
+    "number": 22,
+    "public_path": "/daily-threat-briefing-sunday-november-29-2026",
+    "severity": "critical",
+    "threats": [
+      "vulnerability-exploit",
+      "ransomware",
+      "data-breach"
+    ],
+    "title": "Daily Threat Briefing: Sunday, November 29, 2026"
   }
 ]
