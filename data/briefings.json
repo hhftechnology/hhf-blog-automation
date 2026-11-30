@@ -490,5 +490,23 @@
       "data-breach"
     ],
     "title": "Daily Threat Briefing: Sunday, November 29, 2026"
+  },
+  {
+    "cves": [
+      "CVE-2026-125812",
+      "CVE-2026-138392",
+      "CVE-2026-138290",
+      "CVE-2026-138355",
+      "CVE-2026-124286"
+    ],
+    "date": "2026-11-30",
+    "industries": [],
+    "number": 23,
+    "public_path": "/daily-threat-briefing-monday-november-30-2026",
+    "severity": "critical",
+    "threats": [
+      "vulnerability-exploit"
+    ],
+    "title": "Daily Threat Briefing: Monday, November 30, 2026"
   }
 ]

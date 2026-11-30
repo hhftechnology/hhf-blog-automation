@@ -1394,6 +1394,39 @@
     "status": "Analyzed",
     "verification": "nvd+kev"
   },
+  "CVE-2026-124286": {
+    "cvss": {
+      "score": 9.1,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": {
+      "date": "2026-11-30",
+      "percentile": 0.22848,
+      "score": 0.00368
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-11-30",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-11-30",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-124286",
+      "https://cna.erlef.org/cves/CVE-2026-124286.html",
+      "https://github.com/erlang/otp/commit/74782afedd9090bad0ab1dede237a2389e94743f",
+      "https://github.com/erlang/otp/commit/938a5246a52d30897b4f47439352da4425ea6fc5",
+      "https://github.com/erlang/otp/commit/d9a931963d3d49c7f73ea509221c9c66737977c7",
+      "https://github.com/erlang/otp/security/advisories/GHSA-7mff-v332-665j",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-124286",
+      "https://www.erlang.org/doc/system/versions.html#order-of-versions"
+    ],
+    "status": "Awaiting Analysis",
+    "verification": "nvd+kev"
+  },
   "CVE-2026-125055": {
     "cvss": {
       "score": 9.8,
@@ -1469,6 +1502,33 @@
       "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125350"
     ],
     "status": "Analyzed",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-125812": {
+    "cvss": {
+      "score": 9.8,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+    },
+    "epss": {
+      "date": "2026-11-30",
+      "percentile": 0.70681,
+      "score": 0.01307
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-11-30",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-11-30",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
+      "https://patchstack.com/database/wordpress/plugin/wp-rocket/vulnerability/wordpress-wp-rocket-plugin-3-24-2-remote-code-execution-rce-vulnerability?_s_id=cve"
+    ],
+    "status": "Deferred",
     "verification": "nvd+kev"
   },
   "CVE-2026-126173": {
@@ -2888,6 +2948,101 @@
       "https://vuldb.com/cve/CVE-2026-138223",
       "https://vuldb.com/submit/1074298",
       "https://vuldb.com/vuln/445092"
+    ],
+    "status": "Deferred",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-138290": {
+    "cvss": {
+      "score": 9.3,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": {
+      "date": "2026-11-30",
+      "percentile": 0.85575,
+      "score": 0.02517
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-11-30",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-11-30",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
+      "https://github.com/dujiaode/DSL2640B/tree/main/04-scoutflt-scinflt-filter-cmd-injection",
+      "https://vuldb.com/cve/CVE-2026-138290",
+      "https://vuldb.com/submit/1074582",
+      "https://vuldb.com/vuln/445115",
+      "https://vuldb.com/vuln/445115/cti",
+      "https://www.dlink.com/"
+    ],
+    "status": "Deferred",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-138355": {
+    "cvss": {
+      "score": 9.3,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": {
+      "date": "2026-11-30",
+      "percentile": 0.85576,
+      "score": 0.02517
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-11-30",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-11-30",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-138355",
+      "https://github.com/jiangnandiyishenqin/D-link-R95A1",
+      "https://vuldb.com/cve/CVE-2026-138355",
+      "https://vuldb.com/submit/1074377",
+      "https://vuldb.com/vuln/445158",
+      "https://vuldb.com/vuln/445158/cti",
+      "https://www.dlink.com/"
+    ],
+    "status": "Deferred",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-138392": {
+    "cvss": {
+      "score": 9.4,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": {
+      "date": "2026-11-30",
+      "percentile": 0.78774,
+      "score": 0.0178
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-11-30",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-11-30",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-138392",
+      "https://vuldb.com/cve/CVE-2026-138392",
+      "https://vuldb.com/submit/1078323",
+      "https://vuldb.com/vuln/445195",
+      "https://vuldb.com/vuln/445195/cti",
+      "https://www.tenda.com.cn/"
     ],
     "status": "Deferred",
     "verification": "nvd+kev"
