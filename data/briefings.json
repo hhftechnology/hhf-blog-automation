@@ -508,5 +508,28 @@
       "vulnerability-exploit"
     ],
     "title": "Daily Threat Briefing: Monday, November 30, 2026"
+  },
+  {
+    "cves": [
+      "CVE-2026-61500",
+      "CVE-2026-140094",
+      "CVE-2026-125812",
+      "CVE-2026-97631",
+      "CVE-2026-140365",
+      "CVE-2026-140406"
+    ],
+    "date": "2026-12-02",
+    "industries": [
+      "technology",
+      "healthcare"
+    ],
+    "number": 24,
+    "public_path": "/daily-threat-briefing-wednesday-december-2-2026",
+    "severity": "critical",
+    "threats": [
+      "vulnerability-exploit",
+      "ransomware"
+    ],
+    "title": "Daily Threat Briefing: Wednesday, December 2, 2026"
   }
 ]

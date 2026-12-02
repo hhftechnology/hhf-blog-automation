@@ -1513,16 +1513,16 @@
       "version": "3.1"
     },
     "epss": {
-      "date": "2026-11-30",
-      "percentile": 0.70681,
-      "score": 0.01307
+      "date": "2026-12-01",
+      "percentile": 0.94512,
+      "score": 0.07323
     },
     "exploitation": "none",
     "firstSeen": "2026-11-30",
     "kev": false,
     "kevDateAdded": null,
     "kevDueDate": null,
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-02",
     "product": "—",
     "references": [
       "https://nvd.nist.gov/vuln/detail/CVE-2026-125812",
@@ -3047,6 +3047,84 @@
     "status": "Deferred",
     "verification": "nvd+kev"
   },
+  "CVE-2026-140094": {
+    "cvss": {
+      "score": 9.9,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+    },
+    "epss": {
+      "date": "2026-12-01",
+      "percentile": 0.21615,
+      "score": 0.00277
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-12-02",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-02",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-140094",
+      "https://access.redhat.com/security/cve/CVE-2026-140094",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2587603"
+    ],
+    "status": "Awaiting Analysis",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-140365": {
+    "cvss": {
+      "score": 9.2,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": null,
+    "exploitation": "none",
+    "firstSeen": "2026-12-02",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-02",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-140365",
+      "https://github.com/BaaRai/ARTEX/commit/241903888445fc5b16a9c099969d8dfad5b1fade",
+      "https://github.com/BaaRai/ARTEX/pull/150",
+      "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-q4j5-2wwq-gmq5",
+      "https://www.vulncheck.com/advisories/artex-0.4.0-before-0.5.1-admin-brute-force-via-api-auth-login"
+    ],
+    "status": "Received",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-140406": {
+    "cvss": {
+      "score": 9.2,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": null,
+    "exploitation": "none",
+    "firstSeen": "2026-12-02",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-02",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-140406",
+      "https://github.com/TryGhost/Ghost/security/advisories/GHSA-fxxr-gqx3-p253",
+      "https://www.vulncheck.com/advisories/ghost-1.0.0-alpha.8-before-6.76.0-brute-force-protection-bypass-via-concurrent-requests"
+    ],
+    "status": "Received",
+    "verification": "nvd+kev"
+  },
   "CVE-2026-14492": {
     "cvss": {
       "score": 9.8,
@@ -3262,6 +3340,36 @@
       "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-40217"
     ],
     "status": "Undergoing Analysis",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-61500": {
+    "cvss": {
+      "score": 9.3,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": {
+      "date": "2026-12-01",
+      "percentile": 0.9346,
+      "score": 0.05981
+    },
+    "exploitation": "kev-confirmed",
+    "firstSeen": "2026-12-02",
+    "kev": true,
+    "kevDateAdded": "2026-11-30",
+    "kevDueDate": "2026-12-03",
+    "lastUpdated": "2026-12-02",
+    "product": "Rejetto HTTP File Server (HFS)",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "https://github.com/rejetto/hfs/releases/tag/v3.2.1",
+      "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key",
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500",
+      "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
+    ],
+    "status": "Analyzed",
     "verification": "nvd+kev"
   },
   "CVE-2026-6460": {
@@ -3633,6 +3741,38 @@
       "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-90817"
     ],
     "status": "Undergoing Analysis",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-97631": {
+    "cvss": {
+      "score": 9.5,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": {
+      "date": "2026-12-01",
+      "percentile": 0.73586,
+      "score": 0.01418
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-12-02",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-02",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-97631",
+      "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m",
+      "http://www.openwall.com/lists/oss-security/2026/10/28/4",
+      "https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/",
+      "https://github.com/microsoft/mu_basecore/pull/1989",
+      "https://github.com/microsoft/mu_basecore/pull/1990",
+      "https://news.ycombinator.com/item?id=50265393"
+    ],
+    "status": "Deferred",
     "verification": "nvd+kev"
   },
   "CVE-2026-99312": {
