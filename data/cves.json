@@ -2730,6 +2730,36 @@
     "status": "Received",
     "verification": "nvd+kev"
   },
+  "CVE-2026-137330": {
+    "cvss": {
+      "score": 9.3,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "version": "4.0"
+    },
+    "epss": {
+      "date": "2026-12-03",
+      "percentile": 0.64659,
+      "score": 0.01025
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-12-04",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-04",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-137330",
+      "https://duartecsantos.github.io/posts/vbulletin2shell/",
+      "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2",
+      "https://vbulletin2shell.com",
+      "https://www.vulncheck.com/advisories/vbulletin-before-6.2.2-patch-level-1-6.2.3-patch-level-1-and-6.2.4-patch-level-1-unauthenticated-rce-via-php-object-injection-vbulletin2shell"
+    ],
+    "status": "Deferred",
+    "verification": "nvd+kev"
+  },
   "CVE-2026-137499": {
     "cvss": {
       "score": 9.3,
@@ -3047,6 +3077,40 @@
     "status": "Deferred",
     "verification": "nvd+kev"
   },
+  "CVE-2026-139281": {
+    "cvss": {
+      "score": 9.1,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "version": "3.1"
+    },
+    "epss": {
+      "date": "2026-12-03",
+      "percentile": 0.6522,
+      "score": 0.01045
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-12-04",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-04",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-139281",
+      "https://git.kernel.org/stable/c/150100520016209a46a0419edc41d1c94ebc7f66",
+      "https://git.kernel.org/stable/c/2004d38294264f89495e09337cba1b1f5bd1db43",
+      "https://git.kernel.org/stable/c/3468d5cb0cbfdc4b1bfa3d5e7ed8ed50c7ac9f5a",
+      "https://git.kernel.org/stable/c/48d522b65fb0ce2bd54f8f5838d77b48afcf1f3e",
+      "https://git.kernel.org/stable/c/55cd1d227de0caa8ab5e0440c2701d3b438d3fb6",
+      "https://git.kernel.org/stable/c/6448b59ff3c83d9f4edc73c082eab7989ebe8e57",
+      "https://git.kernel.org/stable/c/c540c1de02e9bc08a9880cee39a4757ef23365c9",
+      "https://git.kernel.org/stable/c/c6168a32eb25ec8f35e894c3851b87a013fd5b42"
+    ],
+    "status": "Received",
+    "verification": "nvd+kev"
+  },
   "CVE-2026-140094": {
     "cvss": {
       "score": 9.9,
@@ -3125,6 +3189,39 @@
     "status": "Received",
     "verification": "nvd+kev"
   },
+  "CVE-2026-141455": {
+    "cvss": {
+      "score": 9.8,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "version": "3.1"
+    },
+    "epss": {
+      "date": "2026-12-03",
+      "percentile": 0.77842,
+      "score": 0.0169
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-12-04",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-04",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
+      "https://plugins.trac.wordpress.org/browser/wp-event-aggregator/tags/1.9.5/includes/class-wp-event-aggregator-ajax.php#L26",
+      "https://plugins.trac.wordpress.org/browser/wp-event-aggregator/tags/1.9.5/includes/class-wp-event-aggregator-ajax.php#L64",
+      "https://plugins.trac.wordpress.org/browser/wp-event-aggregator/tags/1.9.5/includes/class-wp-event-aggregator-ajax.php#L82",
+      "https://plugins.trac.wordpress.org/browser/wp-event-aggregator/tags/1.9.5/wp-event-aggregator.php#L333",
+      "https://plugins.trac.wordpress.org/changeset/3839161/wp-event-aggregator",
+      "https://plugins.trac.wordpress.org/changeset/3839161/wp-event-aggregator/trunk/includes/class-wp-event-aggregator-ajax.php",
+      "https://www.wordfence.com/threat-intel/vulnerabilities/id/bbb8c91c-769f-49a0-9f71-8a0183b195a6?source=cve"
+    ],
+    "status": "Deferred",
+    "verification": "nvd+kev"
+  },
   "CVE-2026-14492": {
     "cvss": {
       "score": 9.8,
@@ -3200,6 +3297,60 @@
     "references": [
       "https://nvd.nist.gov/vuln/detail/CVE-2026-15266",
       "https://www.ibm.com/support/pages/node/7294607"
+    ],
+    "status": "Awaiting Analysis",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-19214": {
+    "cvss": {
+      "score": 9.9,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+    },
+    "epss": {
+      "date": "2026-12-03",
+      "percentile": 0.60481,
+      "score": 0.00886
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-12-04",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-04",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-19214",
+      "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
+    ],
+    "status": "Awaiting Analysis",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-19215": {
+    "cvss": {
+      "score": 9.9,
+      "severity": "critical",
+      "source": "NVD",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "version": "3.1"
+    },
+    "epss": {
+      "date": "2026-12-03",
+      "percentile": 0.60482,
+      "score": 0.00886
+    },
+    "exploitation": "none",
+    "firstSeen": "2026-12-04",
+    "kev": false,
+    "kevDateAdded": null,
+    "kevDueDate": null,
+    "lastUpdated": "2026-12-04",
+    "product": "—",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-19215",
+      "https://www.synology.com/en-global/security/advisory/Synology_SA_26_24"
     ],
     "status": "Awaiting Analysis",
     "verification": "nvd+kev"
@@ -3633,6 +3784,30 @@
     "references": [
       "https://nvd.nist.gov/vuln/detail/CVE-2026-87268",
       "https://www.oracle.com/security-alerts/cspusep2026.html"
+    ],
+    "status": "Analyzed",
+    "verification": "nvd+kev"
+  },
+  "CVE-2026-87887": {
+    "cvss": {
+      "score": 7.5,
+      "severity": "high",
+      "source": "NVD",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "version": "3.0"
+    },
+    "epss": null,
+    "exploitation": "kev-confirmed",
+    "firstSeen": "2026-12-04",
+    "kev": true,
+    "kevDateAdded": "2026-12-03",
+    "kevDueDate": "2026-12-17",
+    "lastUpdated": "2026-12-04",
+    "product": "Acronis Acronis Backup",
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "https://security-advisory.acronis.com/advisories/SEC-12645",
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"
     ],
     "status": "Analyzed",
     "verification": "nvd+kev"

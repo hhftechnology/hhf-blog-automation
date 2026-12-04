@@ -531,5 +531,26 @@
       "ransomware"
     ],
     "title": "Daily Threat Briefing: Wednesday, December 2, 2026"
+  },
+  {
+    "cves": [
+      "CVE-2026-87887",
+      "CVE-2026-19214",
+      "CVE-2026-19215",
+      "CVE-2026-141455",
+      "CVE-2026-137330",
+      "CVE-2026-139281"
+    ],
+    "date": "2026-12-04",
+    "industries": [
+      "technology"
+    ],
+    "number": 25,
+    "public_path": "/daily-threat-briefing-friday-december-4-2026",
+    "severity": "critical",
+    "threats": [
+      "vulnerability-exploit"
+    ],
+    "title": "Daily Threat Briefing: Friday, December 4, 2026"
   }
 ]
