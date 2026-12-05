@@ -552,5 +552,27 @@
       "vulnerability-exploit"
     ],
     "title": "Daily Threat Briefing: Friday, December 4, 2026"
+  },
+  {
+    "cves": [
+      "CVE-2026-139934",
+      "CVE-2026-80325",
+      "CVE-2026-80326",
+      "CVE-2026-142640",
+      "CVE-2026-142685",
+      "CVE-2026-145040",
+      "CVE-2026-136858",
+      "CVE-2026-58072"
+    ],
+    "date": "2026-12-05",
+    "industries": [],
+    "number": 26,
+    "public_path": "/daily-threat-briefing-saturday-december-5-2026",
+    "severity": "critical",
+    "threats": [
+      "vulnerability-exploit",
+      "credential-theft"
+    ],
+    "title": "Daily Threat Briefing: Saturday, December 5, 2026"
   }
 ]
