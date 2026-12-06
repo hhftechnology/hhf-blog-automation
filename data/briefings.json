@@ -574,5 +574,26 @@
       "credential-theft"
     ],
     "title": "Daily Threat Briefing: Saturday, December 5, 2026"
+  },
+  {
+    "cves": [
+      "CVE-2026-145650",
+      "CVE-2026-145672",
+      "CVE-2026-144937"
+    ],
+    "date": "2026-12-06",
+    "industries": [
+      "healthcare",
+      "technology"
+    ],
+    "number": 27,
+    "public_path": "/daily-threat-briefing-sunday-december-6-2026",
+    "severity": "critical",
+    "threats": [
+      "vulnerability-exploit",
+      "ransomware",
+      "data-breach"
+    ],
+    "title": "Daily Threat Briefing: Sunday, December 6, 2026"
   }
 ]
